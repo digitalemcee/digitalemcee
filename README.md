@@ -13,14 +13,12 @@ Over four weeks, we cover the technical how-to of using AI at work and the very 
 ## What I'm working on
 - **CoachCred** — [coachcredapp.com](https://www.coachcredapp.com)
 - **The Collab Lab** — [trycollablab.com](https://www.trycollablab.com)
-- **howcanaihelp**
-- **workinglab**
 
 ## Learn with me
 - 🎓 [AI for Real Work (Maven)](https://maven.com/collablab/ai-for-real-work)
 
 ## Come say hi
 - 🔗 [Portfolio](https://mcbuilds.lovable.app/)
-- 💼 [LinkedIn](your-linkedin-url)
+- 💼 https://www.linkedin.com/in/mcannon/
 
-Keep building. Keep learning. Keep shipping.
+Thanks for stopping by! Keep building. Keep learning. Keep shipping.

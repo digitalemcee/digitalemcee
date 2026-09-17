@@ -2,7 +2,7 @@
 
 I learned to use GitHub in 2015 as a talent sourcing strategist, back when it was just part of the job. Ideas, sourcing strings, white papers I wanted to remember. Over a decade later, it's still my hub, and most of what lives here is still private. But I'm expanding what I build in public.
 
-These days I run **The Collab Lab, Inc. (US/CAN)**, where I help HR and talent teams move past "we should probably use AI" and into actually doing it. Adoption over awareness. Behavior change over buzzwords. Practice over performance.
+These days I run **The Collab Lab**, where I help HR and talent teams move past "we should probably use AI" and into actually doing it. Adoption over awareness. Behavior change over buzzwords. Practice over performance.
 
 I also build. **CoachCredApp** is my latest, a tool for coaches to track their credentialing hours. You can see more of what I've shipped in my [builder portfolio](https://mcbuilds.lovable.app/).
 
